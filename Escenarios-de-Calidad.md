@@ -1,4 +1,4 @@
-# Escenarios de Calidad / Sistema de Gestión de Gastos
+# Escenarios de Calidad del Sistema de Gestión de Gastos
 
 | Nº | Atributo de calidad | Estímulo | Fuente | Ambiente | Respuesta esperada | Medida de éxito | Prioridad |
 |----|----------------------|-----------|----------|------------|--------------------|----------------|------------|
